@@ -1,0 +1,47 @@
+; Apex Breakout EA - optimized preset
+; Symbol: USDJPY   Timeframe: H1   Mode: Session Range Breakout (Asian range)
+; Research backtest (H1, 2023-10 .. 2026-08, 1% risk/trade, 1.6 pip RT cost):
+;   net +62.4% | CAGR 19.2% | maxDD 9.0% | PF 1.38 | 345 trades | win 48%
+; Session hours are UTC. In the Strategy Tester set InpServerUTCOffset to your
+; broker's GMT offset (usually 2 in winter / 3 in summer for EET brokers).
+;
+InpMode=1
+InpATRPeriod=14||10||2||30||N
+InpSLxATR=2.0||1.0||0.25||3.5||Y
+InpTPxATR=0.0||0.0||1.0||5.0||N
+InpTrailxATR=2.5||0.0||0.5||4.0||Y
+InpBreakevenR=0.0||0.0||0.5||2.0||N
+InpBEOffsetPoints=0
+InpMaxBarsInTrade=0
+InpEntryChannel=24
+InpExitChannel=12
+InpTrendEMAPeriod=200
+InpAllowReverse=false
+InpRangeStartUTC=0||0||1||4||N
+InpRangeEndUTC=7||5||1||9||Y
+InpEntryCutoffUTC=12||10||1||16||Y
+InpForceCloseUTC=19||17||1||22||N
+InpBufferATR=0.25||0.0||0.25||0.75||Y
+InpMinRangeATR=0.0||0.0||0.5||2.0||N
+InpMaxRangeATR=0.0||0.0||1.0||6.0||N
+InpAutoGMTOffset=true
+InpServerUTCOffset=2
+InpTradeMon=true
+InpTradeTue=true
+InpTradeWed=true
+InpTradeThu=true
+InpTradeFri=true
+InpRiskMode=0
+InpRiskPercent=1.0||0.5||0.25||2.0||N
+InpFixedLots=0.10
+InpMaxSpreadPoints=25
+InpMaxDailyLossPct=0
+InpFlattenOnDailyLoss=false
+InpAllowLong=true
+InpAllowShort=true
+InpMagic=920418
+InpSlippagePoints=10
+InpTradeComment=ApexBreakout-JPY
+InpShowPanel=true
+InpPanelX=12
+InpPanelY=28

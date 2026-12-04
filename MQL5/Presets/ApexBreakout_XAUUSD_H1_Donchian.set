@@ -1,0 +1,46 @@
+; Apex Breakout EA - optimized preset
+; Symbol: XAUUSD (Gold)   Timeframe: H1   Mode: Donchian Channel Breakout
+; Research backtest (H1, 2024-03 .. 2026-08, 1% risk/trade, spread $0.45 RT):
+;   net +64.1% | CAGR 23.4% | maxDD 15.7% | PF 1.44 | 253 trades | win 41%
+; Optimization ranges are included for the key parameters (Strategy Tester).
+;
+InpMode=0
+InpATRPeriod=14||10||2||30||N
+InpSLxATR=2.5||1.5||0.25||3.5||Y
+InpTPxATR=0.0||0.0||1.0||6.0||N
+InpTrailxATR=0.0||0.0||0.5||4.0||N
+InpBreakevenR=0.0||0.0||0.5||2.0||N
+InpBEOffsetPoints=0
+InpMaxBarsInTrade=0
+InpEntryChannel=24||16||8||96||Y
+InpExitChannel=12||8||4||48||Y
+InpTrendEMAPeriod=200||0||50||300||N
+InpAllowReverse=true
+InpRangeStartUTC=0
+InpRangeEndUTC=7
+InpEntryCutoffUTC=12
+InpForceCloseUTC=19
+InpBufferATR=0.25
+InpMinRangeATR=0.0||0.0||0.5||2.0||N
+InpMaxRangeATR=0.0||0.0||1.0||6.0||N
+InpAutoGMTOffset=true
+InpServerUTCOffset=2
+InpTradeMon=true
+InpTradeTue=true
+InpTradeWed=true
+InpTradeThu=true
+InpTradeFri=true
+InpRiskMode=0
+InpRiskPercent=1.0||0.5||0.25||2.0||N
+InpFixedLots=0.10
+InpMaxSpreadPoints=60
+InpMaxDailyLossPct=0
+InpFlattenOnDailyLoss=false
+InpAllowLong=true
+InpAllowShort=true
+InpMagic=920417
+InpSlippagePoints=10
+InpTradeComment=ApexBreakout
+InpShowPanel=true
+InpPanelX=12
+InpPanelY=28

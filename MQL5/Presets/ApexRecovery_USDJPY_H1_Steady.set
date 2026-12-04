@@ -1,0 +1,60 @@
+; Apex Breakout RECOVERY EDITION - preset STEADY (for ApexBreakoutRecovery.mq5)
+; Symbol: USDJPY   Timeframe: H1
+; Base strategy: the Guarded session set (range 00-07 UTC, buffer 0.25,
+; max-width 4xATR, no Monday, SL 2.0 / trail 2.5) - the cleanest base for
+; recovery sizing (max losing streak 5 vs 11 for Momentum).
+; Recovery: MULTIPLIER martingale x1.5 per consecutive loss, max 3 steps,
+; HARD cap 3% risk per trade, equity stop 25% below peak (flatten+pause).
+; Research backtest (H1, 2023-10 .. 2026-08, base risk 1%):
+;   net +136.0% | maxDD 13.4% | PF 1.65 | 260 trades | max risk used 3.0%
+; Monte-Carlo (1000 reshuffles): median DD 19%, P95 DD 31%, P(DD>50%) ~0%.
+; This is the martingale variant with a defensible risk profile.
+;
+InpMode=1
+InpATRPeriod=14||10||2||30||N
+InpSLxATR=2.0||1.0||0.25||3.5||Y
+InpTPxATR=0.0||0.0||1.0||5.0||N
+InpTrailxATR=2.5||1.5||0.5||3.5||Y
+InpBreakevenR=0.0||0.0||0.5||2.0||N
+InpBEOffsetPoints=0
+InpMaxBarsInTrade=0
+InpEntryChannel=24
+InpExitChannel=12
+InpTrendEMAPeriod=200
+InpAllowReverse=false
+InpRangeStartUTC=0||0||1||4||N
+InpRangeEndUTC=7||5||1||9||Y
+InpEntryCutoffUTC=12||10||1||16||Y
+InpForceCloseUTC=19||17||1||22||N
+InpBufferATR=0.25||0.0||0.25||0.75||Y
+InpMinRangeATR=0.0||0.0||0.5||2.0||N
+InpMaxRangeATR=4.0||0.0||1.0||6.0||Y
+InpAutoGMTOffset=true
+InpServerUTCOffset=2
+InpTradeMon=false
+InpTradeTue=true
+InpTradeWed=true
+InpTradeThu=true
+InpTradeFri=true
+InpRecoveryMode=1
+InpMartMultiplier=1.5||1.2||0.1||2.0||Y
+InpMartMaxSteps=3||1||1||4||Y
+InpRecoveryTargetR=2.0
+InpMaxRiskPerTrade=3.0||2.0||0.5||5.0||N
+InpReentryMax=0
+InpReentryMult=1.5
+InpEquityStopPct=25.0
+InpRiskMode=0
+InpRiskPercent=1.0||0.5||0.25||2.0||N
+InpFixedLots=0.10
+InpMaxSpreadPoints=25
+InpMaxDailyLossPct=0
+InpFlattenOnDailyLoss=false
+InpAllowLong=true
+InpAllowShort=true
+InpMagic=920501
+InpSlippagePoints=10
+InpTradeComment=ApexRecovery-S
+InpShowPanel=true
+InpPanelX=12
+InpPanelY=28

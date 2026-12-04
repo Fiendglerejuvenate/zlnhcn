@@ -1,0 +1,47 @@
+; Apex Breakout EA - optimized preset
+; Symbol: XAUUSD (Gold)   Timeframe: H1   Mode: Session Range Breakout
+; Research backtest (H1, 2024-03 .. 2026-08, 1% risk/trade, spread $0.45 RT):
+;   net +53.2% | CAGR 19.9% | maxDD 10.6% | PF 1.38 | 396 trades | win 51%
+; Session hours are UTC. In the Strategy Tester set InpServerUTCOffset to your
+; broker's GMT offset (usually 2 in winter / 3 in summer for EET brokers).
+;
+InpMode=1
+InpATRPeriod=14||10||2||30||N
+InpSLxATR=3.0||1.5||0.25||3.5||Y
+InpTPxATR=0.0||0.0||1.0||5.0||N
+InpTrailxATR=0.0||0.0||0.5||4.0||N
+InpBreakevenR=0.0||0.0||0.5||2.0||N
+InpBEOffsetPoints=0
+InpMaxBarsInTrade=0
+InpEntryChannel=24
+InpExitChannel=12
+InpTrendEMAPeriod=200
+InpAllowReverse=false
+InpRangeStartUTC=0||0||1||4||N
+InpRangeEndUTC=6||5||1||9||Y
+InpEntryCutoffUTC=12||10||1||16||Y
+InpForceCloseUTC=21||17||1||22||N
+InpBufferATR=0.0||0.0||0.25||0.75||Y
+InpMinRangeATR=0.0||0.0||0.5||2.0||N
+InpMaxRangeATR=0.0||0.0||1.0||6.0||N
+InpAutoGMTOffset=true
+InpServerUTCOffset=2
+InpTradeMon=true
+InpTradeTue=true
+InpTradeWed=true
+InpTradeThu=true
+InpTradeFri=true
+InpRiskMode=0
+InpRiskPercent=1.0||0.5||0.25||2.0||N
+InpFixedLots=0.10
+InpMaxSpreadPoints=60
+InpMaxDailyLossPct=0
+InpFlattenOnDailyLoss=false
+InpAllowLong=true
+InpAllowShort=true
+InpMagic=920419
+InpSlippagePoints=10
+InpTradeComment=ApexBreakout-XAUs
+InpShowPanel=true
+InpPanelX=12
+InpPanelY=28

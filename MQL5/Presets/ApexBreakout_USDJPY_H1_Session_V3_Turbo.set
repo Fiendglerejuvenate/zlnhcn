@@ -1,0 +1,54 @@
+; Apex Breakout EA - optimized preset (round 3)
+; Symbol: USDJPY   Timeframe: H1   Mode: Session Range Breakout - V3 TURBO
+; Changes vs V2 Momentum: range built over 02:00-07:00 UTC (skips the
+; illiquid 00-02 window -> tighter, more meaningful range), stop tightened
+; to 1.25xATR, trailing widened to 3.0xATR. Verified on a broad plateau:
+; SL 0.9-1.4 and range-start 1-3 all remain strongly profitable.
+; Research backtest (H1, 2023-10 .. 2026-08, 1% risk/trade, 1.6 pip RT):
+;   net +212.4% | maxDD 15.8% | PF 1.48 | Sharpe 1.64 | 391 trades
+;   in-sample +110.7% / out-of-sample +48.3% | positive every year
+; Drawdown runs ~4-5pt above V2 Momentum: use InpRiskPercent=0.7 to match
+; Momentum's risk profile while keeping higher returns.
+; Session hours are UTC. In the Strategy Tester set InpServerUTCOffset to
+; your broker's GMT offset (usually 2 in winter / 3 in summer).
+;
+InpMode=1
+InpATRPeriod=14||10||2||30||N
+InpSLxATR=1.25||0.9||0.15||2.0||Y
+InpTPxATR=0.0||0.0||1.0||5.0||N
+InpTrailxATR=3.0||2.0||0.5||3.5||Y
+InpBreakevenR=0.0||0.0||0.5||2.0||N
+InpBEOffsetPoints=0
+InpMaxBarsInTrade=0
+InpEntryChannel=24
+InpExitChannel=12
+InpTrendEMAPeriod=200
+InpAllowReverse=false
+InpRangeStartUTC=2||0||1||4||Y
+InpRangeEndUTC=7||5||1||9||Y
+InpEntryCutoffUTC=12||10||1||16||Y
+InpForceCloseUTC=19||17||1||22||N
+InpBufferATR=0.0||0.0||0.25||0.75||N
+InpMinRangeATR=0.0||0.0||0.5||2.0||N
+InpMaxRangeATR=0.0||0.0||1.0||6.0||N
+InpAutoGMTOffset=true
+InpServerUTCOffset=2
+InpTradeMon=false
+InpTradeTue=true
+InpTradeWed=true
+InpTradeThu=true
+InpTradeFri=true
+InpRiskMode=0
+InpRiskPercent=1.0||0.5||0.25||2.0||N
+InpFixedLots=0.10
+InpMaxSpreadPoints=25
+InpMaxDailyLossPct=0
+InpFlattenOnDailyLoss=false
+InpAllowLong=true
+InpAllowShort=true
+InpMagic=920422
+InpSlippagePoints=10
+InpTradeComment=ApexBreakout-JPY-T
+InpShowPanel=true
+InpPanelX=12
+InpPanelY=28

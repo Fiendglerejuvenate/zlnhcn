@@ -1,0 +1,11 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# downloaded market data (recreate with research/download_data.py)
+research/data/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# MT5 build artifacts
+*.ex5

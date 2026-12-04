@@ -1,0 +1,52 @@
+; Apex Breakout EA - optimized preset (round 2)
+; Symbol: USDJPY   Timeframe: H1   Mode: Session Range Breakout - MOMENTUM
+; Refined after live-tick validation of the v1 set (FTMO 2022-2026 report:
+; +129%, PF 1.32, DD 12%). Changes vs v1: no breakout buffer, tighter
+; 1.5xATR stop (bigger size per 1% risk), Mondays skipped (net-negative
+; day in both research data and the live-tick report).
+; Research backtest (H1, 2023-10 .. 2026-08, 1% risk/trade, 1.6 pip RT):
+;   net +90.5% | CAGR 26.3% | maxDD 11.3% | PF 1.39 | 328 trades
+;   in-sample +40.4% / out-of-sample +35.7% - broad plateau
+; Session hours are UTC. In the Strategy Tester set InpServerUTCOffset to
+; your broker's GMT offset (usually 2 in winter / 3 in summer).
+;
+InpMode=1
+InpATRPeriod=14||10||2||30||N
+InpSLxATR=1.5||1.0||0.25||3.0||Y
+InpTPxATR=0.0||0.0||1.0||5.0||N
+InpTrailxATR=2.5||1.5||0.5||3.5||Y
+InpBreakevenR=0.0||0.0||0.5||2.0||N
+InpBEOffsetPoints=0
+InpMaxBarsInTrade=0
+InpEntryChannel=24
+InpExitChannel=12
+InpTrendEMAPeriod=200
+InpAllowReverse=false
+InpRangeStartUTC=0||0||1||4||N
+InpRangeEndUTC=7||5||1||9||Y
+InpEntryCutoffUTC=12||10||1||16||Y
+InpForceCloseUTC=19||17||1||22||N
+InpBufferATR=0.0||0.0||0.25||0.75||Y
+InpMinRangeATR=0.0||0.0||0.5||2.0||N
+InpMaxRangeATR=0.0||0.0||1.0||6.0||N
+InpAutoGMTOffset=true
+InpServerUTCOffset=2
+InpTradeMon=false
+InpTradeTue=true
+InpTradeWed=true
+InpTradeThu=true
+InpTradeFri=true
+InpRiskMode=0
+InpRiskPercent=1.0||0.5||0.25||2.0||N
+InpFixedLots=0.10
+InpMaxSpreadPoints=25
+InpMaxDailyLossPct=0
+InpFlattenOnDailyLoss=false
+InpAllowLong=true
+InpAllowShort=true
+InpMagic=920420
+InpSlippagePoints=10
+InpTradeComment=ApexBreakout-JPY-M
+InpShowPanel=true
+InpPanelX=12
+InpPanelY=28
